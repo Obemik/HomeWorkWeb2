@@ -1,0 +1,21 @@
+﻿@page
+@model TemplateSample.Pages.IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div>
+    <h1>Інформація про користувача</h1>
+
+    <p><strong>Ім'я користувача:</strong> @Model.UserName</p>
+
+    <p><strong>Дата народження:</strong> @Model.BirthDate.ToString("dd.MM.yyyy")</p>
+
+    <p><strong>Вік:</strong> @Model.UserAge років</p>
+
+    <p><strong>Статус адміністратора:</strong> @(Model.IsAdmin ? "Так" : "Ні")</p>
+
+    <p><strong>Час створення:</strong> @Model.CreationTime.ToString("dd.MM.yyyy HH:mm:ss")</p>
+
+    <p><strong>Альтернативний формат часу:</strong> @Model.CreationTime.ToString("dddd, dd MMMM yyyy, HH:mm")</p>
+</div>
